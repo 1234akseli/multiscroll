@@ -1,0 +1,12 @@
+[
+  {
+    "id": "rep_auto_1796563835248_rb53",
+    "reporterUid": "system_moderation",
+    "reporterUsername": "filtre_securite",
+    "targetType": "chat_user",
+    "targetId": "aksel_ibessaten",
+    "reason": "4 blocages de sécurité détectés (décision de bannissement réservée au propriétaire) : Sécurité : les fichiers SVG, HTML ou scripts ne sont pas autorisés.",
+    "status": "open",
+    "createdAt": "2026-12-06T13:30:35.247Z"
+  }
+]

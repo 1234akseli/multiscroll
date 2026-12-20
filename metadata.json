@@ -1,0 +1,11 @@
+{
+  "name": "CineGame Tok",
+  "description": "Feed vertical TikTok dédié aux clips de jeux vidéo, scènes et photos de films, et studio avec filtres pour appareil photo.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,574 @@
+{
+  "entities": {
+    "UserAccount": {
+      "title": "UserAccount",
+      "description": "Private authenticated Google user account document storing PII (email) accessible strictly by the owner.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth UID matching the document ID.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Display name shown above the permanent handle (editable once every 14 days once handle is locked).",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "username": {
+          "type": "string",
+          "description": "Unique handle identifier (permanent once handleLocked is true, minimum 5 chars).",
+          "minLength": 1,
+          "maxLength": 50,
+          "pattern": "^[a-zA-Z0-9_.-]+$"
+        },
+        "handleLocked": {
+          "type": "boolean",
+          "description": "True once the user has chosen and permanently locked their unique handle."
+        },
+        "gender": {
+          "type": "string",
+          "description": "User grammatical gender preference (male, female, or unspecified for both).",
+          "enum": ["male", "female", "unspecified"]
+        },
+        "displayNameUpdatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the last display name modification (enforces 14-day cooldown)."
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Verified Google email address (strictly private PII).",
+          "minLength": 3,
+          "maxLength": 160
+        },
+        "avatar": {
+          "type": "string",
+          "description": "Profile photo URL or vector asset path.",
+          "maxLength": 1000
+        },
+        "bannerUrl": {
+          "type": "string",
+          "description": "Profile cover banner image URL or preset gradient key.",
+          "maxLength": 1000
+        },
+        "bio": {
+          "type": "string",
+          "description": "Short creator biography.",
+          "maxLength": 240
+        },
+        "signature": {
+          "type": "string",
+          "description": "Customizable MultiScroll creator signature label.",
+          "maxLength": 64
+        },
+        "signatureStyle": {
+          "type": "string",
+          "description": "Visual style preset for creator signature.",
+          "enum": ["minimal", "neon_amber", "editorial", "studio_pro"]
+        },
+        "signatureAccent": {
+          "type": "string",
+          "description": "Hex accent color for creator signature.",
+          "maxLength": 16
+        },
+        "personalizationEnabled": {
+          "type": "boolean",
+          "description": "Whether personalized feed algorithm is active."
+        },
+        "provider": {
+          "type": "string",
+          "description": "Authentication provider identifier.",
+          "enum": ["google"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when account was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when account was last updated."
+        }
+      },
+      "required": ["uid", "displayName", "username", "email", "provider", "createdAt", "updatedAt"]
+    },
+    "PublicProfile": {
+      "title": "PublicProfile",
+      "description": "Public creator profile card without PII (email) so visitors, friends, and followers can search by unique handle and see author names and gender agreement.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth UID of the creator.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Public display name shown above the permanent handle.",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "username": {
+          "type": "string",
+          "description": "Public permanent unique handle identifier.",
+          "minLength": 1,
+          "maxLength": 50,
+          "pattern": "^[a-zA-Z0-9_.-]+$"
+        },
+        "handleLocked": {
+          "type": "boolean",
+          "description": "Whether the permanent unique handle is locked."
+        },
+        "gender": {
+          "type": "string",
+          "description": "Public grammatical gender preference for agreement.",
+          "enum": ["male", "female", "unspecified"]
+        },
+        "displayNameUpdatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the last display name change."
+        },
+        "avatar": {
+          "type": "string",
+          "description": "Public profile avatar URL.",
+          "maxLength": 1000
+        },
+        "bannerUrl": {
+          "type": "string",
+          "description": "Public profile banner URL or preset gradient key.",
+          "maxLength": 1000
+        },
+        "bio": {
+          "type": "string",
+          "description": "Short public profile bio.",
+          "maxLength": 240
+        },
+        "signature": {
+          "type": "string",
+          "description": "Public creator signature.",
+          "maxLength": 64
+        },
+        "signatureStyle": {
+          "type": "string",
+          "description": "Visual style preset for creator signature.",
+          "enum": ["minimal", "neon_amber", "editorial", "studio_pro"]
+        },
+        "signatureAccent": {
+          "type": "string",
+          "description": "Hex accent color for creator signature.",
+          "maxLength": 16
+        },
+        "followersCount": {
+          "type": "number",
+          "description": "Current number of subscribers."
+        },
+        "followingCount": {
+          "type": "number",
+          "description": "Current number of accounts followed."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the latest profile update."
+        }
+      },
+      "required": ["uid", "displayName", "username", "followersCount", "followingCount", "updatedAt"]
+    },
+    "HandleReservation": {
+      "title": "HandleReservation",
+      "description": "Immutable reservation document enforcing global uniqueness and permanence of every chosen user handle (>4 characters).",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth UID of the handle owner.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_-]+$"
+        },
+        "handle": {
+          "type": "string",
+          "description": "Lowercase permanent unique handle matching document ID.",
+          "minLength": 5,
+          "maxLength": 30,
+          "pattern": "^[a-z0-9][a-z0-9_-]{3,28}[a-z0-9]$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the handle was permanently claimed."
+        }
+      },
+      "required": ["uid", "handle", "createdAt"]
+    },
+    "FollowRelation": {
+      "title": "FollowRelation",
+      "description": "Subscription relationship between a Google-authenticated follower and a target creator username.",
+      "type": "object",
+      "properties": {
+        "followerUid": {
+          "type": "string",
+          "description": "Firebase Auth UID of the subscribing user.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_-]+$"
+        },
+        "targetUsername": {
+          "type": "string",
+          "description": "Username of the followed creator.",
+          "minLength": 1,
+          "maxLength": 50,
+          "pattern": "^[a-zA-Z0-9_.-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when subscription was created."
+        }
+      },
+      "required": ["followerUid", "targetUsername", "createdAt"]
+    },
+    "UserSubscription": {
+      "title": "UserSubscription",
+      "description": "Owner-only Premium subscription tier, ad-free preference, and anti-spam daily publishing quota counters.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth UID matching the document ID.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_-]+$"
+        },
+        "plan": {
+          "type": "string",
+          "description": "Active MultiScroll subscription tier.",
+          "enum": ["free", "plus", "studio"]
+        },
+        "adsDisabled": {
+          "type": "boolean",
+          "description": "Whether feed ads (every 3 posts) are disabled by Premium subscription."
+        },
+        "quotaDate": {
+          "type": "string",
+          "description": "UTC/local date string YYYY-MM-DD for current daily anti-spam quota window.",
+          "minLength": 10,
+          "maxLength": 10,
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "gamesUsedToday": {
+          "type": "number",
+          "description": "Number of custom AI games published today."
+        },
+        "appsUsedToday": {
+          "type": "number",
+          "description": "Number of interactive AI apps published today."
+        },
+        "filtersUsedToday": {
+          "type": "number",
+          "description": "Number of AR filters published today."
+        },
+        "postsUsedToday": {
+          "type": "number",
+          "description": "Number of videos, photos, music tracks, slides, or posts published today."
+        },
+        "referralBonusCreations": {
+          "type": "number",
+          "description": "Bonus daily creations earned via referrals."
+        },
+        "resetEpoch": {
+          "type": "number",
+          "description": "Monotonic timestamp/epoch of latest explicit quota reset."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the latest subscription or quota update."
+        }
+      },
+      "required": ["uid", "plan", "adsDisabled", "quotaDate", "gamesUsedToday", "filtersUsedToday", "postsUsedToday", "updatedAt"]
+    },
+    "FeedPost": {
+      "title": "FeedPost",
+      "description": "Cloud-persisted MultiScroll publication (video, photo, 6-AI playable game, AR filter, music track, slide deck, or live stream metadata).",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "type": { "type": "string", "enum": ["video", "photo", "audio_track", "presentation", "playable_game", "playable_app", "text_post", "gif"] },
+        "category": { "type": "string", "enum": ["games", "apps", "films", "videos", "images", "camera", "music", "powerpoint", "gifs"] },
+        "visibility": { "type": "string", "enum": ["public", "private", "friends", "subscribers"] },
+        "title": { "type": "string", "maxLength": 160 },
+        "caption": { "type": "string", "maxLength": 500 },
+        "authorUid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "authorUsername": { "type": "string", "minLength": 1, "maxLength": 50 },
+        "authorName": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "authorAvatar": { "type": "string", "maxLength": 1000 },
+        "mediaUrl": { "type": "string", "maxLength": 2000 },
+        "posterUrl": { "type": "string", "maxLength": 2000 },
+        "likes": { "type": "number" },
+        "commentsCount": { "type": "number" },
+        "bookmarksCount": { "type": "number" },
+        "sharesCount": { "type": "number" },
+        "views": { "type": "number" },
+        "payloadJson": { "type": "string", "maxLength": 120000 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "type", "category", "visibility", "title", "authorUid", "authorUsername", "authorName", "mediaUrl", "likes", "commentsCount", "bookmarksCount", "sharesCount", "views", "createdAt", "updatedAt"]
+    },
+    "PostComment": {
+      "title": "PostComment",
+      "description": "Moderated user comment (with optional image or GIF attachment) inside a post's comments subcollection.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "postId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "authorUid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "authorUsername": { "type": "string", "minLength": 1, "maxLength": 50 },
+        "authorName": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "authorAvatar": { "type": "string", "maxLength": 1000 },
+        "text": { "type": "string", "maxLength": 1000 },
+        "mediaUrl": { "type": "string", "maxLength": 2000 },
+        "mediaType": { "type": "string", "enum": ["image", "gif"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "postId", "authorUid", "authorUsername", "authorName", "text", "createdAt"]
+    },
+    "ChatRoom": {
+      "title": "ChatRoom",
+      "description": "Direct messaging room between two verified friends.",
+      "type": "object",
+      "properties": {
+        "chatId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "participantUids": { "type": "array", "items": { "type": "string" } },
+        "participantUsernames": { "type": "array", "items": { "type": "string" } },
+        "lastMessageText": { "type": "string", "maxLength": 500 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["chatId", "participantUids", "participantUsernames", "updatedAt"]
+    },
+    "ChatMessage": {
+      "title": "ChatMessage",
+      "description": "Real-time direct message inside /chats/{chatId}/messages/{messageId}.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "senderUid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "senderUsername": { "type": "string", "minLength": 1, "maxLength": 50 },
+        "text": { "type": "string", "minLength": 1, "maxLength": 2000 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "senderUid", "senderUsername", "text", "createdAt"]
+    },
+    "GameLeaderboardScore": {
+      "title": "GameLeaderboardScore",
+      "description": "Best verified high score for a playable game post.",
+      "type": "object",
+      "properties": {
+        "postId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "username": { "type": "string", "minLength": 1, "maxLength": 50 },
+        "displayName": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "avatar": { "type": "string", "maxLength": 1000 },
+        "score": { "type": "number" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["postId", "uid", "username", "displayName", "score", "updatedAt"]
+    },
+    "SafetyReport": {
+      "title": "SafetyReport",
+      "description": "Moderation safety report created by any verified user and readable/actionable exclusively by the platform owner.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "reporterUid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "reporterUsername": { "type": "string", "minLength": 1, "maxLength": 50 },
+        "targetType": { "type": "string", "enum": ["post", "comment", "chat_user"] },
+        "targetId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "reason": { "type": "string", "minLength": 3, "maxLength": 400 },
+        "status": { "type": "string", "enum": ["open", "resolved", "dismissed"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "reporterUid", "reporterUsername", "targetType", "targetId", "reason", "status", "createdAt"]
+    },
+    "UserNotification": {
+      "title": "UserNotification",
+      "description": "Cloud notification delivered to a specific user UID.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "recipientUid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "senderUid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "type": { "type": "string", "enum": ["email_code", "friend_request", "friend_accepted", "follower", "like", "comment", "system"] },
+        "title": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "message": { "type": "string", "minLength": 1, "maxLength": 400 },
+        "read": { "type": "boolean" },
+        "friendUsername": { "type": "string", "maxLength": 50 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "recipientUid", "senderUid", "type", "title", "message", "read", "createdAt"]
+    },
+    "StoryItem": {
+      "title": "StoryItem",
+      "description": "24-hour story published by a verified MultiScroll creator (photo, video, text, or 3D filter).",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "authorUid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "authorUsername": { "type": "string", "minLength": 1, "maxLength": 50 },
+        "authorName": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "authorAvatar": { "type": "string", "maxLength": 1000 },
+        "mediaType": { "type": "string", "enum": ["photo", "video", "text", "filter_3d"] },
+        "mediaUrl": { "type": "string", "maxLength": 2000 },
+        "caption": { "type": "string", "maxLength": 280 },
+        "payloadJson": { "type": "string", "maxLength": 32000 },
+        "viewsCount": { "type": "number" },
+        "expiresAt": { "type": "string", "format": "date-time" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "authorUid", "authorUsername", "authorName", "mediaType", "mediaUrl", "viewsCount", "expiresAt", "createdAt"]
+    },
+    "UserPreferences": {
+      "title": "UserPreferences",
+      "description": "Owner-only synced cross-device personalization, signature, language, and video watch-resume state.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "personalizationEnabled": { "type": "boolean" },
+        "lang": { "type": "string", "maxLength": 8 },
+        "signature": { "type": "string", "maxLength": 64 },
+        "signatureStyle": { "type": "string", "enum": ["minimal", "neon_amber", "editorial", "studio_pro"] },
+        "signatureAccent": { "type": "string", "maxLength": 16 },
+        "watchProgressJson": { "type": "string", "maxLength": 64000 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "personalizationEnabled", "updatedAt"]
+    },
+    "AdCampaign": {
+      "title": "AdCampaign",
+      "description": "Paid global video ad campaigns visible to Free and lightened for Plus users.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_-]+$" },
+        "advertiserUid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_-]+$" },
+        "advertiserEmail": { "type": "string", "minLength": 3, "maxLength": 160 },
+        "brandName": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "title": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "description": { "type": "string", "maxLength": 400 },
+        "ctaLabel": { "type": "string", "minLength": 1, "maxLength": 60 },
+        "videoUrl": { "type": "string", "minLength": 1, "maxLength": 2000 },
+        "websiteUrl": { "type": "string", "minLength": 4, "maxLength": 2000 },
+        "budgetEur": { "type": "number" },
+        "durationDays": { "type": "number" },
+        "estimatedPlayers": { "type": "number" },
+        "estimatedPlayersPerDay": { "type": "number" },
+        "status": { "type": "string", "enum": ["active", "expired"] },
+        "transactionId": { "type": "string", "minLength": 3, "maxLength": 160 },
+        "expiresAt": { "type": "string", "format": "date-time" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "advertiserUid", "advertiserEmail", "brandName", "title", "ctaLabel", "videoUrl", "websiteUrl", "budgetEur", "durationDays", "status", "transactionId", "expiresAt", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": {
+        "$ref": "#/entities/UserAccount"
+      },
+      "description": "Owner-only private user account document containing verified Google PII."
+    },
+    "/public_profiles/{userId}": {
+      "schema": {
+        "$ref": "#/entities/PublicProfile"
+      },
+      "description": "Public creator identity card without sensitive PII fields."
+    },
+    "/handles/{handle}": {
+      "schema": {
+        "$ref": "#/entities/HandleReservation"
+      },
+      "description": "Immutable unique handle registry (>4 chars) preventing duplicate handles."
+    },
+    "/follows/{followId}": {
+      "schema": {
+        "$ref": "#/entities/FollowRelation"
+      },
+      "description": "Creator subscription edges owned by the followerUid."
+    },
+    "/subscriptions/{userId}": {
+      "schema": {
+        "$ref": "#/entities/UserSubscription"
+      },
+      "description": "Owner-only Premium subscription state and daily anti-spam publishing quota document."
+    },
+    "/posts/{postId}": {
+      "schema": {
+        "$ref": "#/entities/FeedPost"
+      },
+      "description": "Cloud-synced feed posts with visibility controls."
+    },
+    "/posts/{postId}/comments/{commentId}": {
+      "schema": {
+        "$ref": "#/entities/PostComment"
+      },
+      "description": "Comments (text + optional image/GIF) attached to a feed post."
+    },
+    "/chats/{chatId}": {
+      "schema": {
+        "$ref": "#/entities/ChatRoom"
+      },
+      "description": "Direct messaging rooms accessible strictly to the two participant UIDs."
+    },
+    "/chats/{chatId}/messages/{messageId}": {
+      "schema": {
+        "$ref": "#/entities/ChatMessage"
+      },
+      "description": "Encrypted/participant-gated direct messages inside a chat room."
+    },
+    "/game_scores/{scoreId}": {
+      "schema": {
+        "$ref": "#/entities/GameLeaderboardScore"
+      },
+      "description": "Game leaderboard records keyed by postId__uid."
+    },
+    "/reports/{reportId}": {
+      "schema": {
+        "$ref": "#/entities/SafetyReport"
+      },
+      "description": "User safety reports readable and actionable exclusively by the platform owner."
+    },
+    "/notifications/{notificationId}": {
+      "schema": {
+        "$ref": "#/entities/UserNotification"
+      },
+      "description": "Real-time persistent notifications addressed to a recipientUid."
+    },
+    "/stories/{storyId}": {
+      "schema": {
+        "$ref": "#/entities/StoryItem"
+      },
+      "description": "Cloud-synced 24h stories visible to visitors and managed by creator/admin."
+    },
+    "/user_preferences/{userId}": {
+      "schema": {
+        "$ref": "#/entities/UserPreferences"
+      },
+      "description": "Owner-only synced personalization, signature, language, and watch resume positions."
+    },
+    "/ads/{adId}": {
+      "schema": {
+        "$ref": "#/entities/AdCampaign"
+      },
+      "description": "Globally visible paid advertiser video campaigns."
+    }
+  }
+}

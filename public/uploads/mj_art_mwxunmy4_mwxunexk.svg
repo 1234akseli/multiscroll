@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="sky" cx="50%" cy="38%" r="70%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.45"/>
+      <stop offset="48%" stop-color="#09223a"/>
+      <stop offset="100%" stop-color="#030811"/>
+    </radialGradient>
+    <linearGradient id="floor" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#030811"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#sky)"/>
+  <circle cx="261" cy="155" r="0.9" fill="#ffffff" opacity="0.52"/><circle cx="251" cy="179" r="2.0" fill="#fb923c" opacity="0.56"/><circle cx="399" cy="255" r="0.9" fill="#fb923c" opacity="0.89"/><circle cx="16" cy="187" r="2.4" fill="#fb923c" opacity="0.76"/><circle cx="420" cy="217" r="1.8" fill="#fb923c" opacity="0.80"/><circle cx="57" cy="78" r="2.1" fill="#fb923c" opacity="0.79"/><circle cx="128" cy="104" r="2.1" fill="#fb923c" opacity="0.54"/><circle cx="568" cy="225" r="2.4" fill="#fb923c" opacity="0.34"/><circle cx="524" cy="257" r="1.1" fill="#fb923c" opacity="0.72"/><circle cx="541" cy="299" r="1.2" fill="#fb923c" opacity="0.41"/><circle cx="70" cy="187" r="2.5" fill="#fb923c" opacity="0.66"/><circle cx="491" cy="45" r="2.6" fill="#ffffff" opacity="0.33"/><circle cx="355" cy="191" r="2.0" fill="#fb923c" opacity="0.69"/><circle cx="462" cy="6" r="1.9" fill="#ffffff" opacity="0.49"/><circle cx="325" cy="99" r="0.9" fill="#fb923c" opacity="0.72"/><circle cx="544" cy="53" r="1.4" fill="#ffffff" opacity="0.61"/><circle cx="503" cy="260" r="1.6" fill="#fb923c" opacity="0.32"/><circle cx="35" cy="47" r="1.7" fill="#fb923c" opacity="0.66"/><circle cx="401" cy="182" r="0.8" fill="#ffffff" opacity="0.36"/><circle cx="481" cy="320" r="2.0" fill="#ffffff" opacity="0.79"/><circle cx="512" cy="170" r="1.5" fill="#ffffff" opacity="0.35"/><circle cx="209" cy="308" r="1.5" fill="#fb923c" opacity="0.36"/><circle cx="34" cy="287" r="1.1" fill="#fb923c" opacity="0.28"/><circle cx="16" cy="125" r="1.2" fill="#fb923c" opacity="0.51"/>
+  <circle cx="300" cy="240" r="130" fill="#f97316" opacity="0.16"/>
+  <polygon points="0,450 0,257 60,258 120,297 180,347 240,304 300,293 360,249 420,279 480,334 540,315 600,298 600,450" fill="#030811" opacity="0.88"/>
+  <rect x="0" y="405" width="600" height="195" fill="url(#floor)"/>
+  <line x1="0" y1="405" x2="600" y2="405" stroke="#f97316" stroke-width="2" opacity="0.65"/>
+  <ellipse cx="300" cy="245" rx="95" ry="95" fill="none" stroke="#f97316" stroke-width="2.5" stroke-dasharray="none" opacity="0.52" transform="rotate(4 300 245)"/><ellipse cx="300" cy="245" rx="141" ry="141" fill="none" stroke="#fb923c" stroke-width="2" stroke-dasharray="10 7" opacity="0.4" transform="rotate(5 300 245)"/><ellipse cx="300" cy="245" rx="187" ry="187" fill="none" stroke="#f97316" stroke-width="1.5" stroke-dasharray="none" opacity="0.28" transform="rotate(14 300 245)"/>
+  <text x="300" y="265" font-size="96" text-anchor="middle" dominant-baseline="middle">🪩</text>
+  <text x="148" y="210" font-size="44" text-anchor="middle" opacity="0.9">🌵</text>
+  <text x="456" y="205" font-size="42" text-anchor="middle" opacity="0.95">🔮</text>
+  <rect x="34" y="492" width="532" height="74" rx="18" fill="#070b14" fill-opacity="0.78" stroke="#f97316" stroke-opacity="0.55"/>
+  <text x="54" y="523" font-family="system-ui,sans-serif" font-size="20" font-weight="800" fill="#ffffff">Test game (Les 6 IA)</text>
+  <text x="54" y="549" font-family="monospace" font-size="13" font-weight="700" fill="#fb923c">MIDJOURNEY V6 · Monde Paradoxe</text>
+</svg>

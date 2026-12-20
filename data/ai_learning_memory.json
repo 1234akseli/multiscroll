@@ -1,0 +1,416 @@
+{
+  "version": 3,
+  "app": {
+    "totalEvolutions": 11,
+    "recentPrompts": [
+      {
+        "prompt": "Planificateur budget studio minimaliste",
+        "title": "Studio Budget Pro",
+        "category": "Planning & Tâches",
+        "isModification": false,
+        "vmRepaired": false,
+        "is3dBeta": false,
+        "isDifficultyHeavy": false,
+        "timestamp": "2026-12-09T16:52:29.413Z"
+      },
+      {
+        "prompt": "Studio Neon Ultra",
+        "title": "Studio Neon Ultra",
+        "category": "Studio Audio & Synthé",
+        "isModification": false,
+        "vmRepaired": false,
+        "is3dBeta": false,
+        "isDifficultyHeavy": false,
+        "timestamp": "2026-12-08T17:50:09.498Z"
+      },
+      {
+        "prompt": "Calculatrice budget mensuel",
+        "title": "Calculatrice budget mensuel",
+        "category": "Calculatrice Pro",
+        "isModification": false,
+        "vmRepaired": false,
+        "is3dBeta": false,
+        "isDifficultyHeavy": false,
+        "timestamp": "2026-12-08T17:45:10.665Z"
+      },
+      {
+        "prompt": "Tableau de bord budget minimaliste",
+        "title": "Tableau de bord budget minimaliste",
+        "category": "Suivi & Statistiques",
+        "isModification": false,
+        "vmRepaired": false,
+        "is3dBeta": false,
+        "isDifficultyHeavy": false,
+        "timestamp": "2026-11-27T16:52:16.593Z"
+      },
+      {
+        "prompt": "test app",
+        "title": "Test app",
+        "category": "Espace de Travail Interactif",
+        "isModification": false,
+        "vmRepaired": false,
+        "is3dBeta": false,
+        "isDifficultyHeavy": false,
+        "timestamp": "2026-11-26T17:51:49.636Z"
+      }
+    ],
+    "userRefinementPatterns": [
+      "Auto-entraînement 6 IA (Studio Audio & Synthé, Calculatrice Pro, Suivi & Statistiques) : combiner réactivité tactile 60 FPS, richesse visuelle et zéro latence.",
+      "Adapter finement les accents chromatiques et le contraste tactile selon les préférences visuelles.",
+      "Toujours privilégier de vraies interfaces utilitaires interactives (calculs, graphiques SVG, filtres, export/reset) sans aucun élément de jeu vidéo.",
+      "Garantir une mise en page mobile 320x320 fluide avec contraste élevé, boutons >= 36px et retour instantané."
+    ],
+    "vmLessons": [
+      "Toujours initialiser le DOM et les écouteurs après vérification de nullité sans dépendance CDN externe."
+    ],
+    "learnedTypos": {
+      "calculatrisse": "calculatrice",
+      "calendrierr": "calendrier",
+      "minutteur": "minuteur",
+      "apli": "application"
+    },
+    "difficultyMasteryLevel": 2,
+    "hardChallengeLessons": [
+      "Maîtrise appli complexe (pro) : multi-vues, graphiques Canvas/SVG, raccourcis et persistance avancée.",
+      "Pour les applications complexes : structurer onglets modulaires, sauvegarde d’état, graphiques temps réel et contrôles tactiles fluides."
+    ],
+    "threeDBetaCount": 0,
+    "lastEvolvedAt": "2026-12-09T16:52:29.414Z",
+    "selfTrainCycles": 2,
+    "winningBlueprints": [
+      "Privilégier un rendu immédiat utilisable dès la 1ère seconde avec KPI clair + action directe."
+    ],
+    "avoidPatterns": [
+      "Skip rapide (524ms · apps) sur « apps » : accélérer le démarrage visuel et simplifier la 1ère interaction.",
+      "Éviter les écrans vides nécessitant trop de saisie avant un premier retour visuel."
+    ],
+    "engagementStats": {
+      "positiveSignals": 1,
+      "negativeSignals": 1,
+      "totalLikes": 0,
+      "totalBookmarks": 0,
+      "totalShares": 0,
+      "avgRewardScore": 0.285
+    },
+    "sixAiScores": {
+      "grok": {
+        "evolutions": 7,
+        "masteryScore": 70.4,
+        "lastInsight": "Auto-entraînement 6 IA (Studio Audio & Synthé, Calculatrice Pro, Suivi & Statistiques) : combiner réactivité tactile 60 "
+      },
+      "claude": {
+        "evolutions": 7,
+        "masteryScore": 74.4,
+        "lastInsight": "Auto-entraînement 6 IA (Studio Audio & Synthé, Calculatrice Pro, Suivi & Statistiques) : combiner réactivité tactile 60 "
+      },
+      "specialist": {
+        "evolutions": 7,
+        "masteryScore": 72.4,
+        "lastInsight": "Auto-entraînement 6 IA (Studio Audio & Synthé, Calculatrice Pro, Suivi & Statistiques) : combiner réactivité tactile 60 "
+      },
+      "chatgpt": {
+        "evolutions": 7,
+        "masteryScore": 73.4,
+        "lastInsight": "Auto-entraînement 6 IA (Studio Audio & Synthé, Calculatrice Pro, Suivi & Statistiques) : combiner réactivité tactile 60 "
+      },
+      "perplexi": {
+        "evolutions": 7,
+        "masteryScore": 71.4,
+        "lastInsight": "Auto-entraînement 6 IA (Studio Audio & Synthé, Calculatrice Pro, Suivi & Statistiques) : combiner réactivité tactile 60 "
+      },
+      "copilot": {
+        "evolutions": 7,
+        "masteryScore": 70.4,
+        "lastInsight": "Auto-entraînement 6 IA (Studio Audio & Synthé, Calculatrice Pro, Suivi & Statistiques) : combiner réactivité tactile 60 "
+      }
+    }
+  },
+  "game": {
+    "totalEvolutions": 25,
+    "recentPrompts": [
+      {
+        "prompt": "Arène de cristaux galactiques",
+        "title": "Crystal Arena DX",
+        "category": "Jeu Sur-Mesure : Arene de cristaux galac",
+        "isModification": false,
+        "vmRepaired": false,
+        "is3dBeta": false,
+        "isDifficultyHeavy": false,
+        "timestamp": "2026-12-09T16:52:05.380Z"
+      },
+      {
+        "prompt": "Neon Cyber Quest",
+        "title": "Neon Cyber Quest (Les 6 IA)",
+        "category": "Jeu Sur-Mesure : Neon cyber quest",
+        "isModification": false,
+        "vmRepaired": false,
+        "is3dBeta": false,
+        "isDifficultyHeavy": false,
+        "timestamp": "2026-12-08T17:49:58.329Z"
+      },
+      {
+        "prompt": "Jeu runner cyber neon",
+        "title": "Jeu runner cyber neon (Les 6 IA)",
+        "category": "Jeu Sur-Mesure : Jeu runner cyber neon",
+        "isModification": false,
+        "vmRepaired": false,
+        "is3dBeta": false,
+        "isDifficultyHeavy": false,
+        "timestamp": "2026-12-08T17:45:10.641Z"
+      },
+      {
+        "prompt": "Course de vaisseaux origami dans un canyon neon",
+        "title": "Course de vaisseaux origami dans un canyon neon (Les 6 IA)",
+        "category": "Grand Prix F1 Circuit & Nitro",
+        "isModification": false,
+        "vmRepaired": false,
+        "is3dBeta": false,
+        "isDifficultyHeavy": false,
+        "timestamp": "2026-11-27T16:52:16.230Z"
+      },
+      {
+        "prompt": "grenouille astronaute 3D",
+        "title": "Grenouille astronaute 3D (Les 6 IA)",
+        "category": "Jeu Sur-Mesure : Grenouille astronaute 3",
+        "isModification": false,
+        "vmRepaired": false,
+        "is3dBeta": true,
+        "isDifficultyHeavy": false,
+        "timestamp": "2026-11-26T17:51:57.322Z"
+      },
+      {
+        "prompt": "test game",
+        "title": "Test game (Les 6 IA)",
+        "category": "Jeu Sur-Mesure : Test jeu",
+        "isModification": false,
+        "vmRepaired": false,
+        "is3dBeta": false,
+        "isDifficultyHeavy": false,
+        "timestamp": "2026-11-26T17:51:49.605Z"
+      },
+      {
+        "prompt": "⚽ Un jeu de foot avec dribbles et tirs au but",
+        "title": "⚽ Un jeu de foot avec dribbles et tirs au but (Les 6 IA)",
+        "category": "Football Match & Lucarnes 60 FPS",
+        "isModification": true,
+        "vmRepaired": false,
+        "is3dBeta": false,
+        "isDifficultyHeavy": false,
+        "timestamp": "2026-11-26T17:13:18.910Z"
+      },
+      {
+        "prompt": "Crée-moi ce jeu de foot maintenant",
+        "title": "Crée-moi ce jeu de foot maintenant (Les 6 IA)",
+        "category": "Football Match & Lucarnes 60 FPS",
+        "isModification": false,
+        "vmRepaired": false,
+        "is3dBeta": false,
+        "isDifficultyHeavy": false,
+        "timestamp": "2026-11-26T17:13:07.277Z"
+      }
+    ],
+    "userRefinementPatterns": [
+      "Auto-entraînement 6 IA : intensifier l’accroche dès la 1ère seconde (mouvement, objectifs visibles, particules instantanées).",
+      "Compréhension orthographique étendue (6 corrections apprises) pour interpréter les fautes sans bloquer l’utilisateur.",
+      "Mode 3D (Beta) : projection perspective Canvas 2D/3D (x/z, profondeur, grilles 3D, tri par Z) sans CDN externe.",
+      "Appliquer les ajustements de gameplay demandés (\"⚽ Un jeu de foot avec dribbles et tirs au but\") sans réinitialiser les mécaniques principales.",
+      "Respecter fidèlement chaque thème, personnage, couleur et règle demandés avec contrôles tactiles + clavier 60 FPS.",
+      "Rendre immédiatement le décor, le héros et le HUD dès la frame 0 (zéro écran noir) avec bouton Rejouer réactif."
+    ],
+    "vmLessons": [
+      "Protéger requestAnimationFrame, le redimensionnement canvas et les collisions contre NaN ou états non initialisés."
+    ],
+    "learnedTypos": {
+      "fautbal": "football",
+      "kisine": "cuisine",
+      "vaisso": "vaisseau",
+      "dyficile": "difficile",
+      "game": "jeu",
+      "vaisseaux": "vaisseau"
+    },
+    "difficultyMasteryLevel": 3,
+    "hardChallengeLessons": [
+      "Maîtrise difficulté (pro) : boss multi-phases, projectiles ciblés, dash d’esquive et vagues dynamiques.",
+      "Pour les jeux difficiles/hardcore : inclure phases de boss multi-attaques, vagues progressives, esquives dash et patterns intelligents."
+    ],
+    "threeDBetaCount": 2,
+    "lastEvolvedAt": "2026-12-09T16:52:05.381Z",
+    "selfTrainCycles": 5,
+    "winningBlueprints": [
+      "Action immédiate dès la frame 0 avec feedback particules, score combo et contrôles tactiles fluides."
+    ],
+    "avoidPatterns": [
+      "Skip rapide (659ms · gaming) sur « games » : accélérer le démarrage visuel et simplifier la 1ère interaction.",
+      "Skip rapide (372ms · football+3d_ar) sur « games » : accélérer le démarrage visuel et simplifier la 1ère interaction.",
+      "Éviter les temps morts ou écrans d’attente statiques qui provoquent un scroll rapide (<1.8s)."
+    ],
+    "engagementStats": {
+      "positiveSignals": 0,
+      "negativeSignals": 2,
+      "totalLikes": 0,
+      "totalBookmarks": 0,
+      "totalShares": 0,
+      "avgRewardScore": 0.108
+    },
+    "sixAiScores": {
+      "grok": {
+        "evolutions": 12,
+        "masteryScore": 72.6,
+        "lastInsight": "Auto-entraînement 6 IA : intensifier l’accroche dès la 1ère seconde (mouvement, objectifs visibles, particules instantan"
+      },
+      "claude": {
+        "evolutions": 12,
+        "masteryScore": 76.6,
+        "lastInsight": "Auto-entraînement 6 IA : intensifier l’accroche dès la 1ère seconde (mouvement, objectifs visibles, particules instantan"
+      },
+      "specialist": {
+        "evolutions": 12,
+        "masteryScore": 74.6,
+        "lastInsight": "Auto-entraînement 6 IA : intensifier l’accroche dès la 1ère seconde (mouvement, objectifs visibles, particules instantan"
+      },
+      "chatgpt": {
+        "evolutions": 12,
+        "masteryScore": 75.6,
+        "lastInsight": "Auto-entraînement 6 IA : intensifier l’accroche dès la 1ère seconde (mouvement, objectifs visibles, particules instantan"
+      },
+      "perplexi": {
+        "evolutions": 12,
+        "masteryScore": 73.6,
+        "lastInsight": "Auto-entraînement 6 IA : intensifier l’accroche dès la 1ère seconde (mouvement, objectifs visibles, particules instantan"
+      },
+      "copilot": {
+        "evolutions": 12,
+        "masteryScore": 72.6,
+        "lastInsight": "Auto-entraînement 6 IA : intensifier l’accroche dès la 1ère seconde (mouvement, objectifs visibles, particules instantan"
+      }
+    }
+  },
+  "filter": {
+    "totalEvolutions": 14,
+    "recentPrompts": [
+      {
+        "prompt": "Néon cyberpunk holographique",
+        "title": "Cyber Prism 3D",
+        "category": "cyber_neon",
+        "isModification": false,
+        "vmRepaired": false,
+        "is3dBeta": true,
+        "isDifficultyHeavy": false,
+        "timestamp": "2026-12-09T16:52:43.449Z"
+      },
+      {
+        "prompt": "Studio Neon Ultra",
+        "title": "Studio neon ultra (Les 6 IA)",
+        "category": "cyber_neon",
+        "isModification": false,
+        "vmRepaired": false,
+        "is3dBeta": false,
+        "isDifficultyHeavy": false,
+        "timestamp": "2026-12-08T17:50:09.537Z"
+      },
+      {
+        "prompt": "Lunettes hologramme dorées",
+        "title": "Lunettes hologramme dorees (Les 6 IA)",
+        "category": "cyber_neon",
+        "isModification": false,
+        "vmRepaired": false,
+        "is3dBeta": false,
+        "isDifficultyHeavy": false,
+        "timestamp": "2026-12-08T17:45:10.683Z"
+      },
+      {
+        "prompt": "Visiere holographique cyber samurai",
+        "title": "Visiere holographique cyber samourai (Les 6 IA)",
+        "category": "cyber_neon",
+        "isModification": false,
+        "vmRepaired": false,
+        "is3dBeta": true,
+        "isDifficultyHeavy": false,
+        "timestamp": "2026-11-27T16:52:16.943Z"
+      },
+      {
+        "prompt": "test filter",
+        "title": "Test filtre (Les 6 IA)",
+        "category": "generative_custom",
+        "isModification": false,
+        "vmRepaired": false,
+        "is3dBeta": false,
+        "isDifficultyHeavy": false,
+        "timestamp": "2026-11-26T17:51:49.657Z"
+      }
+    ],
+    "userRefinementPatterns": [
+      "Auto-entraînement 6 IA (cyber_neon, generative_custom) : combiner réactivité tactile 60 FPS, richesse visuelle et zéro latence.",
+      "Compréhension orthographique étendue (6 corrections apprises) pour interpréter les fautes sans bloquer l’utilisateur.",
+      "Mode 3D (Beta) : anneaux orbitaux 3D en perspective et ombrages de profondeur holographiques.",
+      "Préserver les calques existants lors d’une retouche incrémentale (ajout/suppression d’un accessoire ou changement de couleur).",
+      "Garder le flux caméra net sans voile opaque grâce à des filtres CSS équilibrés et un tracking fluide 60 FPS."
+    ],
+    "vmLessons": [
+      "Valider strictement chaque enum headAccessory / eyeAccessory / faceDeco / particlesType avant rendu caméra."
+    ],
+    "learnedTypos": {
+      "courone": "couronne",
+      "lunete": "lunettes",
+      "cybrepunk": "cyberpunk",
+      "filtr": "filtre",
+      "filter": "filtre",
+      "samurai": "samourai"
+    },
+    "difficultyMasteryLevel": 2,
+    "hardChallengeLessons": [
+      "Maîtrise filtre AR complexe (pro) : couches faciales haute précision + effets particules synchronisés.",
+      "Pour les filtres AR avancés : superposer effets multi-calques, particules synchronisées et anneaux holographiques sans masquer le visage."
+    ],
+    "threeDBetaCount": 4,
+    "lastEvolvedAt": "2026-12-09T16:52:43.449Z",
+    "selfTrainCycles": 2,
+    "winningBlueprints": [
+      "Superposer des accessoires lumineux harmonieux qui laissent le visage net et expressif."
+    ],
+    "avoidPatterns": [
+      "Skip rapide (463ms · gaming+3d_ar) sur « camera » : accélérer le démarrage visuel et simplifier la 1ère interaction.",
+      "Éviter les filtres trop sombres ou surchargés qui masquent l’expression du visage."
+    ],
+    "engagementStats": {
+      "positiveSignals": 0,
+      "negativeSignals": 1,
+      "totalLikes": 0,
+      "totalBookmarks": 0,
+      "totalShares": 0,
+      "avgRewardScore": 0.27
+    },
+    "sixAiScores": {
+      "grok": {
+        "evolutions": 6,
+        "masteryScore": 70,
+        "lastInsight": "Auto-entraînement 6 IA (cyber_neon, generative_custom) : combiner réactivité tactile 60 FPS, richesse visuelle et zéro l"
+      },
+      "claude": {
+        "evolutions": 6,
+        "masteryScore": 74,
+        "lastInsight": "Auto-entraînement 6 IA (cyber_neon, generative_custom) : combiner réactivité tactile 60 FPS, richesse visuelle et zéro l"
+      },
+      "specialist": {
+        "evolutions": 6,
+        "masteryScore": 72,
+        "lastInsight": "Auto-entraînement 6 IA (cyber_neon, generative_custom) : combiner réactivité tactile 60 FPS, richesse visuelle et zéro l"
+      },
+      "chatgpt": {
+        "evolutions": 6,
+        "masteryScore": 73,
+        "lastInsight": "Auto-entraînement 6 IA (cyber_neon, generative_custom) : combiner réactivité tactile 60 FPS, richesse visuelle et zéro l"
+      },
+      "perplexi": {
+        "evolutions": 6,
+        "masteryScore": 71,
+        "lastInsight": "Auto-entraînement 6 IA (cyber_neon, generative_custom) : combiner réactivité tactile 60 FPS, richesse visuelle et zéro l"
+      },
+      "copilot": {
+        "evolutions": 6,
+        "masteryScore": 70,
+        "lastInsight": "Auto-entraînement 6 IA (cyber_neon, generative_custom) : combiner réactivité tactile 60 FPS, richesse visuelle et zéro l"
+      }
+    }
+  }
+}

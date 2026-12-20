@@ -1,0 +1,32 @@
+[
+  {
+    "id": "eml_1796664318054_clthf",
+    "toEmail": "user@example.com",
+    "category": "support_confirmation",
+    "subject": "[MultiScroll Support] Demande bien reçue : Question paiement",
+    "deliveryMode": "preview",
+    "previewUrl": "https://ethereal.email/message/axbr96F0v4dcPn2Yaxbr.ctEX3gcisJdAAAAA-NaI4WiaNaKxK3n1McfmfU",
+    "messageId": "<422fda0b-87c4-8c63-ff2c-85d3f216fe29@multiscroll.app>",
+    "createdAt": "2026-12-07T17:25:18.054Z"
+  },
+  {
+    "id": "eml_1796664316146_qvv89",
+    "toEmail": "akselibessaten1@gmail.com",
+    "category": "support_request",
+    "subject": "[MultiScroll Support] Question paiement",
+    "deliveryMode": "preview",
+    "previewUrl": "https://ethereal.email/message/axbr96F0v4dcPn2Yaxbr.KX872eNdc2zAAAAAkIw98uKx6mN.g-FN76FL0A",
+    "messageId": "<b0ef17f6-cf8c-4fa5-4fa4-9facdcb11a31@multiscroll.app>",
+    "createdAt": "2026-12-07T17:25:16.146Z"
+  },
+  {
+    "id": "eml_1796664313883_7rmiu",
+    "toEmail": "verify-check@example.com",
+    "category": "security_code",
+    "subject": "[MultiScroll] Votre code de vérification : 174287",
+    "deliveryMode": "preview",
+    "previewUrl": "https://ethereal.email/message/axbr96F0v4dcPn2Yaxbr-SxbOEvqCAjGAAAAAddoZVwDrkSXBlp8toOnTls",
+    "messageId": "<52066da3-4686-ba4c-bdab-ecc08099e3c2@multiscroll.app>",
+    "createdAt": "2026-12-07T17:25:13.883Z"
+  }
+]

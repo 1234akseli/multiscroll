@@ -1,0 +1,16 @@
+{
+  "backupId": "bkp_2026-12-07T17-25-12-359Z",
+  "createdAt": "2026-12-07T17:25:12.361Z",
+  "filesBackedUp": [
+    "server_posts.json",
+    "server_friends.json",
+    "server_reports.json",
+    "server_user_prefs.json",
+    "server_series.json",
+    "server_series_autosave.json",
+    "engagement.json",
+    "uploads_manifest.json"
+  ],
+  "totalBytes": 10549,
+  "sha256": "7e84a332dc3ced1ca09fe095e515b0da9bb2f01b5acfdeb37f711541000e6511"
+}

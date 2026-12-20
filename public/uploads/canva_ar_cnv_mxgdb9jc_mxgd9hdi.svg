@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="cnvBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09223a"/>
+      <stop offset="100%" stop-color="#030811"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#cnvBg)"/>
+  <circle cx="300" cy="245" r="145" fill="none" stroke="#ec4899" stroke-width="4" stroke-dasharray="14 8" opacity="0.8"/>
+  <circle cx="300" cy="245" r="110" fill="#ec4899" fill-opacity="0.12" stroke="#fb923c" stroke-width="2" opacity="0.75"/>
+  <text x="300" y="255" font-size="88" text-anchor="middle" dominant-baseline="middle">🧦</text>
+  <rect x="44" y="420" width="512" height="136" rx="18" fill="#070b14" fill-opacity="0.82" stroke="#ec4899" stroke-opacity="0.55"/>
+  <text x="64" y="454" font-family="system-ui,sans-serif" font-size="20" font-weight="800" fill="#ffffff">Cyber Prism 3D</text>
+  <text x="64" y="484" font-family="monospace" font-size="13" fill="#fb923c">CANVA AR · neon_halo · cyber_neon_glasses</text>
+  <text x="64" y="508" font-family="monospace" font-size="12" fill="#cbd5e1">DECO: cyber_hud | FX: matrix_rain | LENS: chromatic | 3D</text>
+  <circle cx="520" cy="454" r="14" fill="#ec4899"/>
+  <circle cx="484" cy="454" r="14" fill="#fb923c"/>
+</svg>
